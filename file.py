@@ -9,8 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-# Hardcoded API key (replace with your actual API key)
-API_KEY = '47bff7b8ff4d4ebbbe3e97b4cc000f80'  # Replace 'your_api_key_here' with your actual API key
+API_KEY = '47bff7b8ff4d4ebbbe3e97b4cc000f80' 
 
 
 def fetch_news(api_key, topic, max_articles=10):
